@@ -1,13 +1,13 @@
 <div align="center">
-  <h1>Dots</h1>
+  <h3>Dots</h3>
   <strong>Development of Technology and Software</strong>
 </div>
 
-## Sobre a Dots
+### Sobre a Dots
 
 Somos uma empresa de tecnologia do Rio de Janeiro dedicada ao desenvolvimento de software, produtos digitais e soluções tecnológicas. Combinamos engenharia de requisitos, arquitetura de sistemas e design minimalista para criar soluções seguras, intuitivas e escaláveis, com código limpo e sustentável.
 
-## Áreas de atuação
+### Áreas de atuação
 
 <table rules="rows" frame="void">
   <tbody><tr><td><strong>Dots</strong> — Aplicativos, plataformas web e sistemas integrados para empresas e organizações.</td></tr></tbody>
@@ -15,13 +15,13 @@ Somos uma empresa de tecnologia do Rio de Janeiro dedicada ao desenvolvimento de
   <tbody><tr><td><strong>Dots Education</strong> — Soluções digitais voltadas à educação, à ciência e à disseminação do conhecimento.</td></tr></tbody>
 </table>
 
-## Princípios de engenharia
+### Princípios de engenharia
 
 - **Planejamento** — Compreensão do problema, levantamento de requisitos e documentação das decisões.
 - **Arquitetura** — Modelagem de sistemas, estruturas de dados bem definidas, segurança e facilidade de manutenção.
 - **Execução** — Desenvolvimento iterativo, qualidade de código e alinhamento à identidade visual e aos objetivos do negócio.
 
-<h2 align="center">Tecnologias e ferramentas</h2>
+<h3 align="center">Tecnologias e ferramentas</h3>
 
 <p align="center">Selecionamos a tecnologia de acordo com os requisitos de cada projeto.</p>
 
@@ -56,7 +56,7 @@ Somos uma empresa de tecnologia do Rio de Janeiro dedicada ao desenvolvimento de
   <img src="https://img.shields.io/badge/Espressif-E7352C?style=flat-square&amp;logo=espressif&amp;logoColor=white" alt="Espressif" width="140" height="36">
 </p>
 
-## Contato
+### Contato
 
 <div align="center">
   <p>Tem um projeto em mente? Fale com a nossa equipe.</p>
