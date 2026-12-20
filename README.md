@@ -1,51 +1,69 @@
 <div align="center">
-
-# Dots
-
-### Development of Technology and Software
-
-*Transformando possibilidades em aplicativos, plataformas e sistemas que conectam pessoas, negócios, cidades e conhecimento.*
-
+  <h1>Dots</h1>
+  <p><strong>Development of Technology and Software</strong></p>
+  <p>Desenvolvemos tecnologia para conectar pessoas, negócios, cidades e conhecimento.</p>
 </div>
 
 ## Sobre a Dots
 
-A **Dots** é uma empresa de tecnologia carioca voltada ao desenvolvimento de software, produtos digitais e soluções tecnológicas inteligentes.
+Somos uma empresa de tecnologia do Rio de Janeiro dedicada ao desenvolvimento de software, produtos digitais e soluções tecnológicas. Combinamos engenharia de requisitos, arquitetura de sistemas e design minimalista para criar soluções seguras, intuitivas e escaláveis, com código limpo e sustentável.
 
-Nosso trabalho une **engenharia de requisitos**, **modelagem de sistemas** e **design minimalista** para resolver problemas reais com código limpo, manutenível e escalável — escolhendo sempre a tecnologia certa para cada desafio.
+## Áreas de atuação
 
-## Princípios
+| Área | O que desenvolvemos |
+| :--- | :--- |
+| **Dots** | Aplicativos, plataformas web e sistemas integrados para empresas e organizações. |
+| **Dots Ways** | Tecnologia aplicada ao turismo, conectando viajantes, roteiros, negócios locais e a identidade cultural das cidades. |
+| **Dots Education** | Soluções digitais voltadas à educação, à ciência e à disseminação do conhecimento. |
 
-| 01\. Planejamento | 02\. Arquitetura | 03\. Execução |
-| :--- | :--- | :--- |
-| Compreensão profunda do problema, levantamento de requisitos e documentação antes de escrever código. | Modelagem sólida, estruturas de dados bem definidas e foco em qualidade, segurança e evolução contínua. | Desenvolvimento objetivo, iterativo e alinhado à identidade visual e aos resultados do negócio. |
+## Princípios de engenharia
 
-## Tecnologias e Ferramentas
+- **Planejamento** — Compreensão do problema, levantamento de requisitos e documentação das decisões.
+- **Arquitetura** — Modelagem de sistemas, estruturas de dados bem definidas, segurança e facilidade de manutenção.
+- **Execução** — Desenvolvimento iterativo, qualidade de código e alinhamento à identidade visual e aos objetivos do negócio.
 
-<div align="center">
+<h2 align="center">Tecnologias e ferramentas</h2>
 
-**Desenvolvimento Web e Software** <p align="center"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" height="32" />&nbsp; <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" height="32" />&nbsp; <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" height="32" />&nbsp; <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" height="32" />&nbsp; <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="32" />&nbsp; <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="32" />&nbsp; <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" height="32" /> </p>
+<p align="center">Selecionamos a tecnologia de acordo com os requisitos de cada projeto.</p>
 
-**Análise de Dados e Visão Computacional** <p align="center"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="32" />&nbsp; <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" height="32" />&nbsp; <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" height="32" />&nbsp; <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" height="32" />&nbsp; <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" height="32" /> </p>
+<p align="center">
+  <strong>Desenvolvimento web e software</strong><br>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" height="24">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" height="24">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" height="24">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" height="24">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=black" alt="Java" height="24">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" height="24">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" height="24">
+</p>
 
-**Sistemas Embarcados e Hardware** <p align="center"> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" height="32" />&nbsp; <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" height="32" />&nbsp; <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" height="32" />&nbsp; <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" height="32" />&nbsp; <img src="https://img.shields.io/badge/Orange%20Pi-FF8A00?style=for-the-badge&logoColor=white" alt="Orange Pi" height="32" />&nbsp; <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" height="32" />&nbsp; <img src="https://img.shields.io/badge/Espressif-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="Espressif" height="32" /> </p>
+<p align="center">
+  <strong>Análise de dados e visão computacional</strong><br>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="24">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" height="24">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" height="24">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" height="24">
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" alt="LaTeX" height="24">
+</p>
 
-</div>
-
-## Ecossistema e Áreas de Atuação
-
-* **Desenvolvimento de Software Sob Medida** — Aplicativos, plataformas web e sistemas integrados para empresas e organizações.
-* **Dots Ways** — Tecnologia aplicada ao turismo, conectando viajantes, roteiros, empresas e a identidade cultural de cada cidade.
-* **Dots Education** — Soluções tecnológicas voltadas à educação, ciência e disseminação do conhecimento.
+<p align="center">
+  <strong>Sistemas embarcados e hardware</strong><br>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" height="24">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="24">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" height="24">
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" alt="Raspberry Pi" height="24">
+  <img src="https://img.shields.io/badge/Orange%20Pi-C65102?style=flat-square" alt="Orange Pi" height="24">
+  <img src="https://img.shields.io/badge/Arduino-008184?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino" height="24">
+  <img src="https://img.shields.io/badge/Espressif-E7352C?style=flat-square&amp;logo=espressif&amp;logoColor=white" alt="Espressif" height="24">
+</p>
 
 ## Contato
 
 <div align="center">
-
-Tem um projeto em mente ou quer saber mais sobre a Dots? Fale com a nossa equipe:
-
-<br />
-
-<p align="center"> <a href="https://dots.tec.br"> <img src="https://img.shields.io/badge/dots.tec.br-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site oficial Dots" height="46" /> </a> &nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/company/dotstec/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="46" /> </a> &nbsp;&nbsp;&nbsp; <a href="mailto:dots.tec.br@gmail.com"> <img src="https://img.shields.io/badge/E--mail-1D1D1F?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail" height="46" /> </a> </p>
-
+  <p>Tem um projeto em mente? Fale com a nossa equipe.</p>
+  <p>
+    <a href="https://dots.tec.br"><img src="https://img.shields.io/badge/dots.tec.br-1D1D1F?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iNTUuMiAtMzEgMzIgMzIiPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNNzYuMTk1MzEyLC0yMC4zMjgxMjVDNzMuMDI3MzQ0LC0yMC4zMjgxMjUgNzEuNDQ1MzEyLC0xOC4zMTI1MDAgNzEuNDQ1MzEyLC0xNC4yODEyNTBMNzEuNDQ1MzEyLC01LjY3MTg3NUw3My43NDIxODgsLTMuNjcxODc1Qzc0LjQxNzk2OSwtMy42NzE4NzUgNzUuMTM2NzE5LC0zLjY3MTg3NSA3NS44OTg0MzgsLTMuNjcxODc1Qzc2LjY2Nzk2OSwtMy42NzE4NzUgNzcuNDg0Mzc1LC0zLjY3MTg3NSA3OC4zNTE1NjIsLTMuNjcxODc1QzgwLjA0Njg3NSwtMy42NzE4NzUgODAuODk4NDM4LC0zLjA2NjQwNiA4MC44OTg0MzgsLTEuODU5Mzc1QzgwLjg5ODQzOCwtMC42MTcxODggODAuMDQ2ODc1LDAuMDAwMDAwIDc4LjM1MTU2MiwwLjAwMDAwMEw3MS45NzY1NjIsMC4wMDAwMDBMNjcuNjAxNTYyLC00LjE0MDYyNUw2Ny42MDE1NjIsLTE0LjI5Njg3NUM2Ny42MDE1NjIsLTE4LjMxNjQwNiA2Ni41OTM3NTAsLTIwLjMyODEyNSA2NC41ODU5MzgsLTIwLjMyODEyNUM2Mi41MzEyNTAsLTIwLjMyODEyNSA2MS41MDc4MTIsLTIwLjk0NTMxMiA2MS41MDc4MTIsLTIyLjE4NzUwMEM2MS41MDc4MTIsLTIzLjM5NDUzMSA2Mi41MzEyNTAsLTI0LjAwMDAwMCA2NC41ODU5MzgsLTI0LjAwMDAwMEM2Ni41OTM3NTAsLTI0LjAwMDAwMCA2Ny42MDE1NjIsLTI1LjAwMDAwMCA2Ny42MDE1NjIsLTI3LjAwMDAwMEM2Ny42MDE1NjIsLTI5LjAwMDAwMCA2OC4yNDIxODgsLTMwLjAwMDAwMCA2OS41MjM0MzgsLTMwLjAwMDAwMEM3MC44MDQ2ODgsLTMwLjAwMDAwMCA3MS40NDUzMTIsLTI5LjAwMDAwMCA3MS40NDUzMTIsLTI3LjAwMDAwMEM3MS40NDUzMTIsLTI1LjAwMDAwMCA3My4wMjczNDQsLTI0LjAwMDAwMCA3Ni4xOTUzMTIsLTI0LjAwMDAwMEM3OS4zMjgxMjUsLTI0LjAwMDAwMCA4MC44OTg0MzgsLTIzLjM5NDUzMSA4MC44OTg0MzgsLTIyLjE4NzUwMEM4MC44OTg0MzgsLTIwLjk0NTMxMiA3OS4zMjgxMjUsLTIwLjMyODEyNSA3Ni4xOTUzMTIsLTIwLjMyODEyNVoiLz48L3N2Zz4%3D" alt="Site oficial da Dots — dots.tec.br" height="52"></a>
+    <a href="https://www.linkedin.com/company/dotstec/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI%2BPHBhdGggZD0iTTUgOGEyIDIgMCAxIDAgMC00IDIgMiAwIDAgMCAwIDRaTTMgMTBoNHYxMUgzek0xMCAxMGg0djEuNWE0IDQgMCAwIDEgMy41LTEuOGMzIDAgNC41IDIgNC41IDVWMjFoLTR2LTZjMC0xLjUtLjYtMi4zLTItMi4zcy0yIDEtMiAyLjN2NmgtNHoiLz48L3N2Zz4%3D" alt="LinkedIn da Dots" height="52"></a>
+    <a href="mailto:dots.tec.br@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail para a Dots" height="52"></a>
+  </p>
 </div>
