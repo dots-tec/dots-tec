@@ -1,7 +1,6 @@
 <div align="center">
   <h1>Dots</h1>
-  <p><strong>Development of Technology and Software</strong></p>
-  <p>Desenvolvemos tecnologia para conectar pessoas, negócios, cidades e conhecimento.</p>
+  <strong>Development of Technology and Software</strong>
 </div>
 
 ## Sobre a Dots
@@ -10,15 +9,11 @@ Somos uma empresa de tecnologia do Rio de Janeiro dedicada ao desenvolvimento de
 
 ## Áreas de atuação
 
-**Dots** — Aplicativos, plataformas web e sistemas integrados para empresas e organizações.
-
----
-
-**Dots Ways** — Tecnologia aplicada ao turismo, conectando viajantes, roteiros, negócios locais e a identidade cultural das cidades.
-
----
-
-**Dots Education** — Soluções digitais voltadas à educação, à ciência e à disseminação do conhecimento.
+<table rules="rows" frame="void">
+  <tbody><tr><td><strong>Dots</strong> — Aplicativos, plataformas web e sistemas integrados para empresas e organizações.</td></tr></tbody>
+  <tbody><tr><td><strong>Dots Ways</strong> — Tecnologia aplicada ao turismo, conectando viajantes, roteiros, negócios locais e a identidade cultural das cidades.</td></tr></tbody>
+  <tbody><tr><td><strong>Dots Education</strong> — Soluções digitais voltadas à educação, à ciência e à disseminação do conhecimento.</td></tr></tbody>
+</table>
 
 ## Princípios de engenharia
 
@@ -32,33 +27,33 @@ Somos uma empresa de tecnologia do Rio de Janeiro dedicada ao desenvolvimento de
 
 <p align="center">
   <strong>Desenvolvimento web e software</strong><br>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" width="169" height="52">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" width="147" height="52">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" width="221" height="52">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" width="128" height="52">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=black" alt="Java" width="137" height="52">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" width="87" height="52">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" width="113" height="52">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" width="117" height="36">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" width="102" height="36">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" width="153" height="36">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" width="89" height="36">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=black" alt="Java" width="95" height="36">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" width="60" height="36">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" width="78" height="36">
 </p>
 
 <p align="center">
   <strong>Análise de dados e visão computacional</strong><br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" width="176" height="52">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" width="173" height="52">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" width="189" height="52">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" width="165" height="52">
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" alt="LaTeX" width="158" height="52">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" width="122" height="36">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" width="120" height="36">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" width="131" height="36">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" width="114" height="36">
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" alt="LaTeX" width="109" height="36">
 </p>
 
 <p align="center">
   <strong>Sistemas embarcados e hardware</strong><br>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" width="91" height="52">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" width="139" height="52">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" width="150" height="52">
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" alt="Raspberry Pi" width="251" height="52">
-  <img src="https://img.shields.io/badge/Orange%20Pi-C65102?style=flat-square" alt="Orange Pi" width="165" height="52">
-  <img src="https://img.shields.io/badge/Arduino-008184?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino" width="186" height="52">
-  <img src="https://img.shields.io/badge/Espressif-E7352C?style=flat-square&amp;logo=espressif&amp;logoColor=white" alt="Espressif" width="202" height="52">
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" width="63" height="36">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" width="96" height="36">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" width="104" height="36">
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" alt="Raspberry Pi" width="174" height="36">
+  <img src="https://img.shields.io/badge/Orange%20Pi-C65102?style=flat-square" alt="Orange Pi" width="114" height="36">
+  <img src="https://img.shields.io/badge/Arduino-008184?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino" width="129" height="36">
+  <img src="https://img.shields.io/badge/Espressif-E7352C?style=flat-square&amp;logo=espressif&amp;logoColor=white" alt="Espressif" width="140" height="36">
 </p>
 
 ## Contato
